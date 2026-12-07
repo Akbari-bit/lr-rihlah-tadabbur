@@ -272,6 +272,17 @@ h3{font-family:var(--sans);font-weight:800;font-size:18px;color:var(--navy-900);
 .pcard ul{list-style:none;margin-top:18px;display:grid;grid-template-columns:1fr 1fr;gap:8px 16px}
 .pcard li{display:flex;gap:8px;font-size:14.5px;font-weight:600}
 .pcard li::before{content:"✓";color:var(--leaf);font-weight:900}
+.wcard{margin-top:28px;background:linear-gradient(135deg,#FFF1C7,#FFE08A);border:2px solid var(--navy-800);border-radius:18px;padding:26px 28px;display:grid;grid-template-columns:auto 1fr;gap:18px 30px;align-items:center;position:relative}
+.wcard .tag{position:absolute;top:-14px;left:24px;background:var(--pink);color:#fff;font-weight:900;font-size:13px;letter-spacing:.08em;text-transform:uppercase;padding:5px 12px;border-radius:8px}
+.wcard h3{font-family:var(--head);font-size:30px;color:var(--navy-800);line-height:1.1}
+.wcard .lead{margin-top:6px;font-weight:700;color:var(--navy-800)}
+.wcard .big{font-family:var(--head);font-weight:700;font-size:48px;color:var(--navy-800);line-height:1.05;margin-top:10px}
+.wcard .big small{font-family:var(--sans);font-size:16px;color:var(--muted);font-weight:700}
+.wcard ul{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:8px 16px}
+.wcard li{display:flex;gap:8px;font-size:14.5px;font-weight:700}
+.wcard li::before{content:"✓";color:var(--leaf);font-weight:900}
+.wcard .ex{grid-column:1/-1;font-size:13.5px;color:var(--navy-800);opacity:.8}
+@media(max-width:760px){.wcard{grid-template-columns:1fr}.wcard ul{grid-template-columns:1fr}}
 .pcard .ex{margin-top:14px;font-size:13.5px;color:var(--muted)}
 .pcard .eb{margin-top:14px;font-size:13.5px;color:var(--muted);border-top:1px dashed var(--line);padding-top:10px}
 .terms{background:var(--sun-50);border:1px solid #F3E2A8;border-radius:18px;padding:26px}
@@ -451,7 +462,7 @@ footer .nm b{color:var(--sun)}
         <a class="btn" href="#daftar">Daftarkan Ananda <svg class="ico"><use href="#i-arrow"/></svg></a>
         <a class="btn ghost" href="#rivera">Lihat kegiatan</a>
       </div>
-      <p class="hand-note"><svg viewBox="0 0 44 30"><path d="M4 24c10-2 22-8 30-18M34 6l-8 1M34 6l-1 8"/></svg><span>Sisa <span class="sisa">27</span> kursi · daftar s.d. 14 Desember</span></p>
+      <p class="hand-note"><svg viewBox="0 0 44 30"><path d="M4 24c10-2 22-8 30-18M34 6l-8 1M34 6l-1 8"/></svg><span>Sisa <span class="sisa">19</span> kursi · daftar s.d. 14 Desember</span></p>
     </div>
     <aside class="ticket" aria-label="Info acara" data-say="Ini info perjalanannya: hari, jam, dan tujuan 🗓️">
       <div class="top"><span>Info perjalanan</span><span>Rp400.000</span></div>
@@ -461,7 +472,7 @@ footer .nm b{color:var(--sun)}
         <li><svg class="ico"><use href="#i-pin"/></svg><div><small>Rute</small><b>Kuttab Ummul Quro Pusat → Rivera Bogor</b><span class="sub">Paket Fun Farming Rivera Outbound &amp; Edutainment</span></div></li>
         <li><svg class="ico"><use href="#i-child"/></svg><div><small>Peserta</small><b>Ananda 5–12 tahun, santri &amp; umum</b></div></li>
       </ul>
-      <div class="seats"><div class="t"><span><span class="joined">28</span> ananda sudah bergabung</span><b>sisa <span class="sisa">27</span> kursi</b></div><div class="bar"><i id="seatBar"></i></div></div>
+      <div class="seats"><div class="t"><span><span class="joined">32</span> ananda sudah bergabung</span><b>sisa <span class="sisa">19</span> kursi</b></div><div class="bar"><i id="seatBar"></i></div></div>
       <div class="countdown" data-to="2026-12-24T07:00:00+07:00">
         <div class="cd"><b>--</b><small>hari</small></div><div class="cd"><b>--</b><small>jam</small></div><div class="cd"><b>--</b><small>menit</small></div>
       </div>
@@ -703,6 +714,11 @@ footer .nm b{color:var(--sun)}
         </ol>
       </div>
     </div>
+    <div class="wcard" id="wali"><span class="tag">Baru · Paket wali</span>
+      <div><h3>Ayah Bunda, yuk ikut dampingi!</h3><p class="lead">Keseruan berpetualang bareng ananda di Rivera 💛</p><p class="big">Rp300.000 <small>/ wali</small></p></div>
+      <ul><li>Transportasi bus PP</li><li>Tiket masuk + 1 wahana bebas pilih</li><li>Makan siang</li><li>Welcome drink</li><li>Snack pulang</li><li>Gazebo titik kumpul rombongan</li><li>Dokumentasi foto kegiatan</li><li>Semua diurus panitia</li></ul>
+      <p class="ex">Kursi bus terbatas, siapa cepat dia dapat. Pilih jumlah wali yang ikut di formulir pendaftaran di bawah.</p>
+    </div>
   </div>
 </section>
 
@@ -724,6 +740,8 @@ footer .nm b{color:var(--sun)}
         <div class="f" data-f="waliHub"><span class="lbl">Hubungan dengan ananda <i>*</i></span>
           <div class="seg" role="radiogroup"><label><input type="radio" name="waliHub" value="Ayah"><span>Ayah</span></label><label><input type="radio" name="waliHub" value="Ibu"><span>Ibu</span></label><label><input type="radio" name="waliHub" value="Wali lain"><span>Wali lain</span></label></div><div class="msg">Mohon pilih salah satu.</div></div>
         <div class="f" data-f="waliWa"><label for="waliWa">Nomor WhatsApp wali <i>*</i></label><input type="tel" id="waliWa" inputmode="tel" placeholder="08xxxxxxxxxx" autocomplete="tel"><div class="msg">Mohon isi nomor WhatsApp yang aktif.</div></div>
+        <div class="f"><label for="waliIkut">Wali ikut mendampingi? (Rp300.000 / wali)</label>
+          <select id="waliIkut"><option value="0">Tidak, ananda berangkat bersama pendamping</option><option value="1">Ya, 1 wali ikut</option><option value="2">Ya, 2 wali ikut</option></select></div>
         <div class="f"><label for="darurat">Nomor darurat lain (opsional)</label><input type="tel" id="darurat" inputmode="tel" placeholder="Nomor keluarga lain"></div>
         <div class="f"><label for="sumber">Dari mana Ayah Bunda mengetahui kegiatan ini?</label>
           <select id="sumber"><option value="">Pilih salah satu</option><option>Grup / informasi kuttab</option><option>Kelana.Id</option><option>Media sosial Little Rohilah</option><option>Teman / keluarga</option><option>Lainnya</option></select></div>
@@ -767,6 +785,7 @@ footer .nm b{color:var(--sun)}
       <details><summary>Bagaimana shalatnya?</summary><p>Dzuhur dan Ashar berjamaah di Rivera. Maghrib di kuttab atau di rumah. Jika macet, shalat di rest area terdekat.</p></details>
       <details><summary>Jam berapa ananda dijemput?</summary><p>Bus pulang 16.00 dan tiba sekitar 18.00. Panitia mengabari saat bus masuk Cibubur. Ananda hanya diserahkan kepada wali; jika diwakilkan, kabari panitia.</p></details>
       <details><summary>Kalau hujan?</summary><p>Kegiatan tetap berjalan dengan penyesuaian. Karena itu jas hujan masuk daftar bawaan.</p></details>
+      <details><summary>Bolehkah Ayah Bunda ikut mendampingi?</summary><p>Boleh! Paket wali Rp300.000 per orang sudah termasuk bus PP, tiket masuk + 1 wahana bebas pilih, makan siang, welcome drink, snack pulang, dan gazebo titik kumpul rombongan. Kursi bus terbatas, pilih jumlah wali di formulir pendaftaran.</p></details>
       <details><summary>Apakah alumni bisa ikut?</summary><p>Bisa, santri alumni Kuttab Ummul Quro Indonesia dengan harga yang sama. Ustadz dan ustadzah alumni ada paket khusus, hubungi panitia.</p></details>
     </div>
   </div>
@@ -783,7 +802,7 @@ footer .nm b{color:var(--sun)}
   </div>
 </footer>
 
-<div class="sbar"><span class="left">Sisa <span class="sisa">27</span> kursi</span><a class="btn line" id="tanya" href="#" target="_blank" rel="noopener">Tanya panitia</a><a class="btn navy" href="#daftar">Daftarkan Ananda</a></div>
+<div class="sbar"><span class="left">Sisa <span class="sisa">19</span> kursi</span><a class="btn line" id="tanya" href="#" target="_blank" rel="noopener">Tanya panitia</a><a class="btn navy" href="#daftar">Daftarkan Ananda</a></div>
 
 <div class="buddy" id="buddy">
   <button type="button" id="buddyBtn" aria-label="Pemandu Rihlah Tadabbur. Ketuk untuk menuju bagian berikutnya">
@@ -813,13 +832,13 @@ footer .nm b{color:var(--sun)}
    Ubah angka peserta di sini setiap ada pendaftar baru, lalu upload ulang.
 =================================================================== */
 const CONFIG = {
-  peserta: 28,   // jumlah ananda yang sudah bergabung
-  kuota: 55
+  peserta: 32,   // jumlah ananda yang sudah bergabung
+  kuota: 51
 };
 /* ================================================================= */
 (function () {
   const CP = { fatimah: { nama: 'Ustadzah Fatimah', wa: '628119493399' }, firdaus: { nama: 'Ustadz Firdaus', wa: '6285177842955' } };
-  const HARGA = { nm1: 400000, nm2: 380000, dp: 100000 };
+  const HARGA = { nm1: 400000, nm2: 380000, dp: 100000, wali: 300000 };
   const rp = n => 'Rp' + n.toLocaleString('id-ID');
   const $ = id => document.getElementById(id);
   const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -936,8 +955,9 @@ const CONFIG = {
   function addChild() { box.appendChild(childTpl()); relabel(); }
   $('addChild').addEventListener('click', () => { addChild(); save(); box.lastElementChild.querySelector('.nama').focus(); });
   function estimate() {
-    const n = box.children.length || 1, sib = n >= 2, nm = (sib ? HARGA.nm2 : HARGA.nm1) * n;
-    $('estimate').innerHTML = `<div class="r"><span>Jumlah ananda</span><b>${n} anak${sib ? ' · promo kakak-adik' : ''}</b></div>
+    const n = box.children.length || 1, sib = n >= 2, w = +$('waliIkut').value || 0, nm = (sib ? HARGA.nm2 : HARGA.nm1) * n + HARGA.wali * w;
+    $('estimate').innerHTML = `<div class="r"><span>Jumlah ananda</span><b>${n} anak${sib ? ' · promo kakak-adik' : ''}</b></div>${w ? `
+      <div class="r"><span>Wali ikut</span><b>${w} × ${rp(HARGA.wali)}</b></div>` : ''}
       <div class="r"><span>Total biaya</span><b>${rp(nm)}</b></div>
       <div class="r big"><span>DP sekarang</span><b>${rp(HARGA.dp * n)}</b></div>
       <small>Sisanya boleh dicicil sampai 14 Desember 2026.</small>`;
@@ -947,7 +967,7 @@ const CONFIG = {
       children: [...box.children].map(c => ({ nama: c.querySelector('.nama').value.trim(), panggilan: c.querySelector('.panggilan').value.trim(),
         jk: (c.querySelector('input[type=radio]:checked') || {}).value || '', lahir: c.querySelector('.lahir').value, asal: c.querySelector('.asal').value, kelas: c.querySelector('.kelas').value.trim() })),
       waliNama: $('waliNama').value.trim(), waliHub: (document.querySelector('input[name=waliHub]:checked') || {}).value || '',
-      waliWa: $('waliWa').value.trim(), darurat: $('darurat').value.trim(), sumber: $('sumber').value, catatan: $('catatan').value.trim(),
+      waliWa: $('waliWa').value.trim(), waliIkut: +$('waliIkut').value || 0, darurat: $('darurat').value.trim(), sumber: $('sumber').value, catatan: $('catatan').value.trim(),
       cp: (document.querySelector('input[name=cp]:checked') || {}).value || 'fatimah'
     };
   }
@@ -961,13 +981,14 @@ const CONFIG = {
     });
     $('waliNama').value = d.waliNama || '';
     if (d.waliHub) { const r = document.querySelector(`input[name=waliHub][value="${d.waliHub}"]`); if (r) r.checked = true; }
-    $('waliWa').value = d.waliWa || ''; $('darurat').value = d.darurat || ''; $('sumber').value = d.sumber || ''; $('catatan').value = d.catatan || '';
+    $('waliWa').value = d.waliWa || ''; $('waliIkut').value = String(d.waliIkut || 0); $('darurat').value = d.darurat || ''; $('sumber').value = d.sumber || ''; $('catatan').value = d.catatan || '';
     if (d.cp) { const r = document.querySelector(`input[name=cp][value="${d.cp}"]`); if (r) r.checked = true; }
     relabel();
   }
   const draft = store.get(); if (draft) restore(draft); else addChild();
   ['waliNama', 'waliWa', 'darurat', 'sumber', 'catatan'].forEach(id => $(id).addEventListener('input', save));
   document.querySelectorAll('input[name=waliHub], input[name=cp]').forEach(r => r.addEventListener('change', save));
+  $('waliIkut').addEventListener('change', () => { save(); estimate(); });
 
   const fmtDate = s => { if (!s) return '-'; const [y, m, d] = s.split('-'); const b = ['Januari','Februari','Maret','April','Mei','Juni','Juli','Agustus','September','Oktober','November','Desember']; return `${+d} ${b[+m - 1]} ${y}`; };
   $('regForm').addEventListener('submit', e => {
@@ -984,7 +1005,7 @@ const CONFIG = {
     mark(document.querySelector('[data-f=agree]'), [...document.querySelectorAll('.ag')].some(a => !a.checked));
     $('formErr').classList.toggle('show', !!first);
     if (first) { first.scrollIntoView({ behavior: 'smooth', block: 'center' }); say('Ada yang belum lengkap, cek yang merah ya ✏️'); return; }
-    const n = d.children.length, sib = n >= 2, nm = (sib ? HARGA.nm2 : HARGA.nm1) * n;
+    const n = d.children.length, sib = n >= 2, w = d.waliIkut || 0, nm = (sib ? HARGA.nm2 : HARGA.nm1) * n + HARGA.wali * w;
     const cp = CP[d.cp] || CP.fatimah;
     const sig = JSON.stringify(d);
     if (sig !== lastSig) { lastSig = sig; lastReg = { id: newId(), kode: newCode() }; }
@@ -1009,7 +1030,7 @@ Nama: ${d.waliNama} (${d.waliHub})
 WhatsApp: ${d.waliWa}${d.darurat ? '\nNomor darurat: ' + d.darurat : ''}
 
 *KATEGORI & BIAYA*
-Jumlah: ${n} anak${sib ? ' (promo kakak-adik)' : ''}
+Jumlah: ${n} anak${sib ? ' (promo kakak-adik)' : ''}${w ? '\nWali ikut mendampingi: ' + w + ' orang x ' + rp(HARGA.wali) : ''}
 Total: ${rp(nm)}
 DP: *${rp(HARGA.dp * n)}*
 ${d.catatan ? '\n*CATATAN UNTUK PENDAMPING*\n' + d.catatan + '\n' : ''}${d.sumber ? '\nTahu kegiatan dari: ' + d.sumber + '\n' : ''}
